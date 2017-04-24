@@ -6,7 +6,7 @@ The best entry point for EE beginner should be [Get Started with Earth Engine](h
 
 # For Developer
 
-You are very welcome to be collaborator of this wiki if you are a github use. Or, you can always [leave me a note](https://github.com/gee-community/ee-community/issues/new) if you have any suggestion.
+You are very welcome to be collaborator of this wiki if you are a github user. Or, you can always [leave me a note](https://github.com/gee-community/ee-community/issues/new) if you have any suggestion.
 
 # Community
 - [EE Developers Community](https://groups.google.com/forum/#!forum/google-earth-engine-developers)
@@ -22,7 +22,7 @@ You are very welcome to be collaborator of this wiki if you are a github use. Or
 
 # EE Javascript Snippets Topics
 - [Classification](Classification)
-- []()
+- [OAuth]()
 - []()
 - []()
 
